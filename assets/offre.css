@@ -1,0 +1,37 @@
+/* Fiches de poste (src/offre-emploi-*.html, générées par _offres/generer.py)
+   Mise en page reprise des fiches du site WordPress. */
+.of{position:relative;isolation:isolate;overflow:hidden;background:#242425;color:#fff}
+.of::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;aspect-ratio:2;min-height:420px;background:url(../media/2026-03-synappco-consulting-agile-management.jpg) 50% 100%/cover;opacity:.52;-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+.of-v{position:absolute;z-index:-1;left:0;right:0;bottom:0;aspect-ratio:2;min-height:420px;pointer-events:none}
+.of-v canvas{position:absolute;inset:0;width:100%;height:100%}.of.is-live::before{display:none}
+.of-w{width:min(1120px,100% - 2*clamp(20px,5vw,80px));margin:0 auto;padding:calc(var(--hdr) + clamp(60px,11svh,110px)) 0 clamp(130px,17vw,240px)}
+.of-h h1{max-width:none;margin:0;padding:clamp(18px,2vw,24px) clamp(18px,2vw,26px);border-left:5px solid var(--o);border-radius:10px;background:#7a4a1c;font:600 clamp(26px,2.6vw,38px)/1.2 var(--s);letter-spacing:0;color:#fff;text-wrap:balance}
+.of-g{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.of-g li{display:inline-flex;align-items:center;gap:11px;padding:9px 28px;border:1px solid transparent;border-radius:30px;font-size:15px;line-height:1.2;color:#fff}
+.of-g .is-contrat{background:var(--o);font-weight:700}
+.of-g .is-niveau{background:#48484a;font-weight:600;color:#ff9a38}
+.of-g .is-lieu{background:#58585a}
+.of-g .is-date{border-color:var(--o)}
+.of-g svg{width:11px;height:15px;fill:currentColor}
+.of-s,.of-p{scroll-margin-top:calc(var(--hdr) + 40px)}
+.of-s{margin-top:clamp(48px,8svh,72px)}
+.of-s h2{position:relative;max-width:none;margin:0 0 14px;padding-left:30px;font:500 17px/1.3 var(--t);letter-spacing:0;text-transform:uppercase;color:var(--o)}
+.of-s h2::before{content:"";position:absolute;left:0;top:1px;bottom:1px;width:5px;background:var(--o)}
+.of-s h3{max-width:none;margin:28px 0 14px;font:600 16px/1.4 var(--t);letter-spacing:0;color:#fff}
+.of-s p,.of-l li{font-size:16px;line-height:1.6}
+.of-s p{max-width:none;margin:0 0 10px;padding-left:30px;color:#fff}
+.of-l,.of-l ul{margin:0;padding:0 0 0 40px;list-style:disc}
+.of-s h2+.of-l{margin-top:26px}.of-l+p,.of-l+.of-l{margin-top:16px}
+.of-l b{font-weight:600}.of-l ul{padding-left:24px;list-style:circle}
+.of-l li::marker{color:#fff}ol.of-l{list-style:decimal}
+.of-p{margin-top:clamp(52px,8svh,76px);padding:clamp(24px,3vw,40px) clamp(18px,2vw,24px) clamp(22px,2.6vw,34px);border:1px solid var(--o);border-radius:10px;background:rgba(84,55,29,.9)}
+.of-p h2{max-width:none;margin:0 0 20px;padding-bottom:12px;border-bottom:2px solid var(--o);font:700 17px/1.3 var(--t);letter-spacing:0;text-transform:uppercase;color:var(--o)}
+.of-p p{max-width:none;margin:0 0 14px;font-size:16px;line-height:1.5;color:#fff}
+.of-p__l{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.of-p__l a{display:inline-flex;align-items:center;gap:9px;min-height:44px;color:#fff;transition:color .3s}
+.of-p__l b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.of-p__l a:hover,.of-p__l a:focus-visible{color:#ffa24d}
+.of-p__l svg{flex:none;width:19px;height:15px;fill:currentColor}
+.of-p__l svg.wa{width:22px;height:22px}
+.of-p .of-p__n{margin:16px 0 0;font-weight:600}.of-p__n:empty{display:none}
+@media (max-width:559px){.of-g li{padding:8px 18px;font-size:14px}.of-s h2,.of-s p{padding-left:20px}.of-l{padding-left:24px}.of-p__l span{flex-basis:100%}}

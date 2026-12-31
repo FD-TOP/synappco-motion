@@ -1,0 +1,106 @@
+/* Corrections réservées au téléphone et à la tablette. Chargée après pages.css. */
+@media (max-width:1100px){
+  /* menu ouvert : sans numéros, lignes plus faciles à toucher */
+  .menu .menu__nav>a{padding:5px 0;gap:0}
+  .menu .menu__nav>a span{display:none}
+  .menu .menu__sub{padding:2px 0 12px;gap:0 20px}
+  .menu .menu__sub a{padding:7px 0;color:rgba(255,255,255,.78)}
+  .menu .menu__side a{padding:5px 0}
+  /* zones à toucher */
+  .hdr__logo{position:relative}
+  .hdr__logo::after{content:"";position:absolute;inset:-12px -10px}
+  .ftr .ftr__bottom nav a,.ftr .ftr__top{padding:12px 0}
+  .ftr .ftr__bottom{row-gap:4px}
+  .crumb a{padding:9px 0;margin:-9px 0}
+  .fq .fq__tel{padding-top:10px;padding-bottom:6px}
+  #formulaire .form .form__topics label span{padding:9px 14px;font-size:14px}
+}
+@media (min-width:761px) and (max-width:960px){
+  #secteurs .sec__info{width:35vw}
+}
+@media (min-width:761px) and (max-width:1100px){
+  #secteurs .bpx .bpx__tag{font-size:10.5px;letter-spacing:-.01em;text-transform:none;padding:6px;background:#0a0a0b}
+}
+@media (max-width:760px){
+  /* accueil, secteurs : étiquettes lisibles */
+  #secteurs .sec__stage{height:714px}
+  #secteurs .bpx{aspect-ratio:auto;height:0;padding-bottom:calc(56.25% + 92px)}
+  #secteurs .bpx:not(.is-active){position:absolute;inset:0 0 auto}
+  #secteurs .bpx .bpx__tag{font-size:12px;line-height:1.15;letter-spacing:0;text-transform:none;text-align:center;padding:6px 9px;background:#0a0a0b;z-index:2}
+  #secteurs .bpx .bpx__tag span{display:block;font-weight:500;color:#ffb066}
+  #secteurs .bpx .bpx__tag em{display:none}
+  #secteurs .bpx .bpx__lead line{stroke-width:2}
+  #secteurs .bpx .bpx__img,#secteurs .bpx .bpx__ov{-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent),linear-gradient(transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent) intersect,linear-gradient(transparent,#000 16%,#000 84%,transparent)}
+  #secteurs .bpx .bpx__hud{font-size:10.5px}
+  /* offres d'emploi de l'accueil : titres sur deux lignes */
+  .cx .cx__win b{font-size:15px;line-height:1.2}
+  .cx .cx__win small{margin-top:3px;font-size:13px}
+  /* secteurs : grille qui dépassait sur les petits écrans */
+  .sk-pa .sk-pa__g{grid-template-columns:minmax(0,1fr)}
+  .sk-pa .sk-pa__l{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sk-tr .sk-tr__v{height:404px;gap:84px 14px;padding:14px 12px}.sk-tr .sk-tr__v small{font-size:12.5px;white-space:normal}.sk-tr .sk-tr__o{width:116px;gap:2px}
+  /* carrières : schéma du process (disposition dans carrieres.js) */
+  .car .ps{font-size:26px;letter-spacing:-.02em}
+  .car .ps .ps__t{font-size:26px}
+  .car .ps .ps__g .ps__i{transform:none}
+  .car .ps .ps__i.is-on text{transform:translateX(5px)}
+  /* courbe : le mot reste à droite du trait vertical */
+  .rz .rz__lab:nth-of-type(2){--x:58%!important}
+}
+@media (max-width:350px){
+  #secteurs .bpx .bpx__tag{font-size:10.5px;padding:5px 6px}
+  .sk-pa .sk-pa__l b{font-size:14px}
+  .sk-pa .sk-pa__l li{padding-inline:3px}
+}
+/* « Le vent a tourné » sur les écrans peu hauts : le schéma ne passe plus sur le texte */
+@media (max-width:899px) and (max-height:700px){
+  .vz.vz--on .vz__b{margin-bottom:26px}
+  .vz.vz--on .vz__lead{margin-bottom:8px;font-size:14px;line-height:1.4}
+  .vz.vz--on .vz__list li{padding:8px 0;font-size:19px}
+}
+/* secteurs de l'accueil : entre 480 et 760 px le schéma ne descend plus sur le texte */
+@media (min-width:480px) and (max-width:760px){
+  #secteurs .sec__blueprint{left:50%;right:auto;width:400px;translate:-50% 0}
+}
+/* téléphone à l'horizontale */
+@media (max-width:960px) and (max-height:500px) and (orientation:landscape){
+  .hero .hero__content{padding-top:calc(var(--hdr) + 12px);padding-bottom:22px;padding-right:44vw}
+  .hero .hero__foot{margin-top:12px;gap:14px}.hero .hero__foot p{font-size:14px;line-height:1.45}.hero .eyebrow{margin-bottom:8px}
+  .hero .hero__car{--cw:min(42vw,calc((100svh - 100px) * 1.24));top:calc(var(--hdr) + 18px);right:2vw}
+  .hero{height:auto;min-height:100svh}
+  .hero .hero__scroll{display:none}
+  .hero .hero__title{font-size:clamp(26px,4.2vw,36px)}
+  .sk-pa .sk-pa__ph{aspect-ratio:16/9}
+}
+/* « Le vent a tourné » : étiquettes en colonne à droite, reliées par un trait à leur pièce, comme sur ordinateur */
+@media (max-width:899px){
+  .vz.vz--on .vz__tags{left:auto;right:var(--pad);width:94px;height:auto;top:20%;bottom:51%}
+  .vz .vz__set{flex-direction:column;justify-content:space-between;gap:0}
+  .vz .vz__tag b::before{display:none}
+}
+@media (min-width:600px) and (max-width:899px){
+  .vz.vz--on .vz__tags{width:200px}
+  .vz .vz__tag b{font-size:16px}
+  .vz .vz__tag span{display:block}
+}
+@media (max-width:899px) and (max-height:500px) and (orientation:landscape){
+  .vz.vz--on .vz__tags{width:110px;top:23%;bottom:47%}
+  .vz .vz__tag span{display:none}
+}
+/* pas de souris sur un écran tactile : le panneau technique pivote doucement tout seul */
+@media (hover:none) and (max-width:1100px) and (prefers-reduced-motion:no-preference){
+  #secteurs .sec__blueprint{animation:mobSway 9s ease-in-out infinite alternate}
+}
+@keyframes mobSway{from{transform:perspective(1400px) rotateY(3deg) rotateX(-1.5deg)}to{transform:perspective(1400px) rotateY(-3deg) rotateX(1.5deg)}}
+/* en-tête : numéro WhatsApp avec son logo en couleurs */
+.hdr__tel svg.wa{width:18px;height:18px;stroke:none;flex:none}.hdr__tel .hdr__old{display:none}
+/* pied de page : place pour le numéro avec l'indicatif +33 et son icône */
+.ftr .ftr__tel svg{flex:none}
+.ftr .ftr__tel svg.wa{width:18px;height:18px;stroke:none}
+@media (min-width:1240px){.ftr .ftr__main{grid-template-columns:minmax(0,1.5fr) minmax(0,1.25fr) minmax(0,.8fr) minmax(0,1fr) minmax(238px,1.2fr)}}
+@media (min-width:1101px) and (max-width:1239px){.ftr .ftr__tel span{font-size:0;gap:0}}
+/* Accueil, fenêtre étroite et peu haute (tablette à l'horizontale, petite fenêtre) : même disposition que sur ordinateur, la voiture ne passe plus sous le titre */
+@media (min-width:761px) and (max-width:1100px) and (max-height:920px){
+  .hero__car{--cw:min(41vw,calc((100svh - 230px) * 1.24));top:calc(50% - var(--cw)*.403);right:max(var(--pad),2vw);opacity:1}
+}
+@media (max-width:899px) and (max-height:500px) and (orientation:landscape){.mx .mx__stage{aspect-ratio:16/10}}
